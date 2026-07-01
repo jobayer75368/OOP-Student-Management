@@ -26,6 +26,6 @@ $student6->add("Ahamad", 18, 88);
 foreach (Student::$allStudents as $student) {
     echo "$student->name - Roll: $student->roll - Mark: $student->mark\n";
 }
-
-echo "Average Mark is:" . Student::averageMark() . "\n";
-echo "Highest Mark is:" . Student::highest();
+echo "Total Mark: " . Student::totalMarks() . "\n";
+echo "Average Mark :" . Student::averageMark() . "\n";
+echo "Highest Mark :" . Student::highest();
